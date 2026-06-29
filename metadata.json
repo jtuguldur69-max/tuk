@@ -1,0 +1,6 @@
+{
+  "name": "VEX Hero",
+  "description": "Exactly recreated VEX hero section with character-by-character animations, video background, and liquid glass navigation card components.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
